@@ -1,1 +1,1 @@
-Welcome to the The-International-Screeps-Bot wiki!
+Currently in progress
