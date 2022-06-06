@@ -1,0 +1,3 @@
+**constructionManager.ts** handles all construction for communes, including planning structures and placing construction sites for them. the constructionManager is an abstraction for the basePlanner and advancedConstructStructurePlans commands.
+
+**basePlanner.ts** directly plans structures for the commune, storing the results in the room's memory.stampAnchors[structureType] for future reference. base planning should only be done once per commune, since the results are cached.
