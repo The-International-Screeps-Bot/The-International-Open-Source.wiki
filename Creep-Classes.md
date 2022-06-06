@@ -1,0 +1,3 @@
+**creepClasses.ts** contains a bunch of classes based on creep roles, which are assigned to creeps in accordance with their role. This allows for prototypes to be added to each role's class individually, instead of to the Creep class.
+
+A creep with the role sourceHarvester, for example, would be given the SourceHarvester class, which contains prototypes for moving to the source and managing the source's structures.
