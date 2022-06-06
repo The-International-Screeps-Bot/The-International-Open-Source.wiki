@@ -1,0 +1,1 @@
+**simpleAllies.ts** contains a class with functions for automatically trading with allies. These functions are then referenced by the internationalManager and marketManager to trade with allies.
