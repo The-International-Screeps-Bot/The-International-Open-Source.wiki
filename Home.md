@@ -6,4 +6,8 @@ This wiki contains in-depth information on important components of the bot, for 
 
 [![Discord link](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/5QubDsB786)
 
+## Get started
+
+* [Structure](https://github.com/CarsonBurke/The-International-Screeps-Bot/wiki/Structure) learn about the fundamental components of the bot
+
 Currently in progress
