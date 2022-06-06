@@ -8,3 +8,7 @@ commands.ts contains a set of global functions that can be called from the conso
     * removes all owned construction site, or those with specified types
 * destroyAllStructures
     * destroys all structures in a given owned room, or those with specified types
+* destroyCommuneStructures
+    * destroys all structures in every commune, or those of specified types
+* claim
+    * Designates a specified commune to respond to a claimRequest for a specified room. Or if there is not yet a claimRequest, it creates one
