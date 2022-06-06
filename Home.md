@@ -9,5 +9,6 @@ This wiki contains in-depth information on important components of the bot, for 
 ## Get started
 
 * [Structure](https://github.com/CarsonBurke/The-International-Screeps-Bot/wiki/Structure) learn about the fundamental components of the bot
+* [Commands](https://github.com/CarsonBurke/The-International-Screeps-Bot/wiki/Commands) see what manual console commands you can use to influence the bot
 
 Currently in progress
