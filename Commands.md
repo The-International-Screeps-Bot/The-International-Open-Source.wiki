@@ -1,4 +1,4 @@
-commands.ts contains a set of global functions that can be called from the console, completing tasks quickly.
+**commands.ts** contains a set of global functions that can be called from the console, completing tasks quickly.
 
 * clearMemory
     * removes all properties from Memory
