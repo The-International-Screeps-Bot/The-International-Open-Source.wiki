@@ -1,0 +1,3 @@
+**creepRoleManager.ts** contains the roleManager function, which collects and organizes each role manager by their name, then assigns them creeps with their role and runs them. All creep actions are abstractly handled through this function.
+
+For example, the haulerManager will be assigned the role hauler, then creeps with the role hauler will be passed into the haulerManager to be handled more specifically.
