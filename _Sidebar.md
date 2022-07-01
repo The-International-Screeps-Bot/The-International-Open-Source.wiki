@@ -10,3 +10,4 @@
 ### Design
 
 * [Structure](https://github.com/CarsonBurke/The-International-Screeps-Bot/wiki/Structure)
+* [Stats](https://github.com/CarsonBurke/The-International-Screeps-Bot/wiki/Stats)
