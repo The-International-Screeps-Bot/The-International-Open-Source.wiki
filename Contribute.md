@@ -2,7 +2,7 @@ This page outlines guidelines and requirements for contributing to The Internati
 
 ## Bot Contribution
 
-Please start by making pull requests. Don't worry about writing perfect code.
+Do you want to edit or improve the bot? Please start by making pull requests. Don't worry about writing perfect code. It's also strongly suggested that you join the [discord server](https://discord.gg/5QubDsB786) to discuss changes. If you become a trusted community member, we'll happily make you a contributor.
 
 Here are some useful links if you want to start writing code for the bot
 * [Creep Role Contribution](https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/Creep-Role-Contribution)
