@@ -1,6 +1,6 @@
 ## Naming
 
-First, add the role name to `constants.roles`, in the constants.ts file.
+First, add the role name to `constants.roles`, in the `constants.ts` file.
 Then in `main.ts` add the role name to the `CreepRoles` type
 
 ## Foundation
