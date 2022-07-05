@@ -11,3 +11,4 @@ Here are some useful links if you want to start writing code for the bot
 
 ## Wiki Contribution
 
+If you'd like to inform people about the features of this bot, the wiki is a great medium. It's publically editable, so you can get started right away! Please do be responsible with content editions though. Try to align with existing syntax and structure, don't cuss, be respectful, etc.
