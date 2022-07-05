@@ -1,12 +1,20 @@
 ## Naming
 
-1. First, add the role name to `constants.roles`, in the constants.ts file.
-2. Next in `main.ts` add the role name to the `CreepRoles` type
+First, add the role name to `constants.roles`, in the constants.ts file.
+Next in `main.ts` add the role name to the `CreepRoles` type
 
 ## Foundation
 
-1. Go to `creepClasses.ts` and create a class for the role. Export it, and assign in the `creepClasses` object
-2. Create a file for the role logic. Example: `hauler.ts` inside export a function for managing the role. It should look like this:
+Go to `creepClasses.ts` and create a class for the role. Export it, and assign in the `creepClasses` object. With haulers for example:
+```TS
+export class Hauler extends Creep {
+     constructor(creepID: Id<Creep>) {
+          super(creepID)
+     }
+}
+creepClasses.hauler = Hauler
+```
+Create a file for the role logic. Example: `hauler.ts` inside export a function for managing the role. It should look like this:
 ```TS
 import { Hauler } from '../../creepClasses'
 
@@ -22,7 +30,7 @@ export function haulerManager(room: Room, creepsOfRole: string[]) {
 
 ## Role logic
 
-Now onto actually adding functionality. Basic code like function calls should go inside the role manager, while more complex code and functions should be attached as prototypes to the role's class. Back in `creepClasses.ts` we can add prototypes and properties to the role:
+Now onto actually adding functionality. Basic code like function calls should go inside the role manager, while more complex code and functions should be attached as prototypes to the role's class. Back in `creepClasses.ts` we can add prototypes and properties to the role
 ```TS
 export class Hauler extends Creep {
 
