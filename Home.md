@@ -1,3 +1,5 @@
+# The International Wiki
+
 ![image](https://user-images.githubusercontent.com/48334001/172077629-fd3f09a4-926e-4903-a1cd-074fb6f1ef5e.png)
 
 This wiki contains in-depth information on important components of the bot, for users and contributors to better understand how the bot works. Please join our discord server if you're interested in contributing to this wiki or bot.
