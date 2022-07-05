@@ -26,7 +26,7 @@ export function haulerManager(room: Room, creepsOfRole: string[]) {
      }
 }
 ```
-3. Finally, go to `creepRoleManagers.ts`, import the role manager, and create a role reference for it in the `managers` object
+Finally, go to `creepRoleManagers.ts`, import the role manager, and create a role reference for it in the `managers` object
 ```TS
 const managers: Record<CreepRoles, Function> = {
      hauler: haulerManager,
