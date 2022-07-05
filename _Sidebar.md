@@ -9,6 +9,7 @@
 
 ### Contribution
 
+* [Contribution](https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/Contribution)
 * [Creep Roles](https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/Creep-Role-Contribution)
 
 ### Design
