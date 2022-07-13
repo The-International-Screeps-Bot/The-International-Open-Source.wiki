@@ -8,4 +8,5 @@ tbd
 
 ## Features
 
-[Commune Defence](https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/Commune-Defence)
+* [Commune Defence](https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/Commune-Defence)
+* [Remote Defence](https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/Remote-Defence)
