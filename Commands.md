@@ -1,4 +1,16 @@
-**commands.ts** contains a set of global functions that can be called from the console, completing tasks quickly.
+## Introduction
+
+`commands.ts` contains a set of global functions that can be called from the console, completing tasks quickly.
+
+## Usage
+
+Because the functions are properties of global, they can be called without qualifiers in console. Here is an example using clearMemory
+```TS
+clearMemory()
+> Return message
+```
+
+## Functions
 
 * clearMemory
     * removes all properties from Memory
