@@ -7,6 +7,10 @@
 * [Commands](https://github.com/CarsonBurke/The-International-Screeps-Bot/wiki/Commands)
 * [Settings](https://github.com/CarsonBurke/The-International-Screeps-Bot/wiki/Settings)
 
+### Features
+
+* [Features](https://github.com/CarsonBurke/The-International-Screeps-Bot/wiki/Features)
+
 ### Contribution
 
 * [Contribute](https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/contribute)
