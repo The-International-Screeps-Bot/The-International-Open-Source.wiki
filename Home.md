@@ -13,6 +13,6 @@ This wiki contains in-depth information on important components of the bot, for 
 * [Features](https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/Features) See what the bot can do.
 * [Commands](https://github.com/CarsonBurke/The-International-Screeps-Bot/wiki/Commands) See what manual console commands you can use to influence the bot.
 * [Structure](https://github.com/CarsonBurke/The-International-Screeps-Bot/wiki/Structure) Learn about the components of the bot.
-* [Contribute](https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/contribute) Help us make this bot that can rival Tigga.
+* [Contribute](https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/contribute) Help us make a bot that can rival Tigga.
 
 Please note this Wiki is currently in progress and has incomplete, untrue, or entirely missing content. If you want to help us on explaining this bot, please see [contribute](https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/contribute).
