@@ -8,4 +8,3 @@ The roomManager in `roomManager.ts` calls functions for rooms, sometimes based o
 
 ## Features
 
-* [Remote Defence](https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/Remote-Defence)
