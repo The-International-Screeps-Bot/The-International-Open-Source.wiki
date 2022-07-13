@@ -1,6 +1,6 @@
 ## Introduction
 
-This bot is segregated into two main managers, the internationalManager, in `internationalManager.ts`, and the roomManager, in `roomManager.ts`.
+These articles will describe specific functions the bot owns, what they can do, and the features related to them.
 
 ## Functions
 
