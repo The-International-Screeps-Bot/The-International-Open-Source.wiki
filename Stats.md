@@ -1,5 +1,7 @@
-Stats are there to get an understanding of what the bot is doing, they can be used in
-grafana as well.
+## Introduction
+
+Stats exist to provide users with an understanding of how the bot is doing, they can be used in
+grafana as well. See `grafanaModel.json` for a pre-built JSON structure to use in your grafana dashboard.
 
 ![image](https://user-images.githubusercontent.com/45623682/176963583-7b4a1a4e-0c91-47a1-ac01-9b6905829bfd.png)
 
@@ -17,7 +19,7 @@ Rooms use ~0.012 CPU and 150 bytes per room.
 
 ### Room memory keys
 
-```
+```TS
      interface RoomStats {
           cl?: number // controllerLevel
           eih: number // energyInputHarvest
