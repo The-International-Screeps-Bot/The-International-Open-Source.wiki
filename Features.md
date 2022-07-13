@@ -1,6 +1,6 @@
 ## Introduction
 
-This article outlines the main things the bot can accomplish
+This article outlines the main things the bot can accomplish, alongside links to the nuances of each feature.
 
 ## Features
 
