@@ -24,5 +24,6 @@ clearMemory()
     * destroys all structures in every commune, or those of specified types
 * claim
     * Designates a specified commune to respond to a claimRequest for a specified room. Or if there is not yet a claimRequest, it creates one
-* allyCreepRequest("room_name")
-    * Help someone near you out. Sends a vanguard pioneer to help build someone's base up. That someone must be on your allyList.
+* allyCreepRequest
+    * Creates an allyCreepRequest for a specified room, that can optionally be assigned to a specified commune
+    * If a room is in range it will respond to the request by sending allyVanguards, who will build ally construction sites until there are none left
