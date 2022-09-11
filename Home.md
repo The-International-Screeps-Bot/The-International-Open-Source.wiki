@@ -1,6 +1,6 @@
 # The International Wiki
 
-![image](https://user-images.githubusercontent.com/48334001/172077629-fd3f09a4-926e-4903-a1cd-074fb6f1ef5e.png)
+![image](https://user-images.githubusercontent.com/48334001/189508568-fb2c91e5-e348-48c7-87ec-6626a81e1330.png)
 
 ## Introduction
 
