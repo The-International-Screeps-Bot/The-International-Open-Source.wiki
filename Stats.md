@@ -1,306 +1,85 @@
-# TL:DR
+# Stats Manager
 
-Every room has an `pre tick` to setup stats and `roomCommuneFinalEndTick` to handle gathered stats.
-Every tick an `pre tick` and `end tick` function will be called to handle international stats and room stats.
-The stats mid run are updated via `globalStatsUpdater` which can add values to specified path.
+This is the documentation for the stats manager module. It is responsible for gathering and handling statistics for rooms and the global game state.
 
-# Setup
+## TL;DR
 
-No setup is required, choose your level of stats the following way:
-- Memory.roomStats = 0 (off)
-- Memory.roomStats = 1 (basic)
-- Memory.roomStats = 2 (detailed) 
+- Every room has an `pre tick` and `end tick` function to handle gathered stats
+- The stats mid run are updated via `globalStatsUpdater`
+- Memory.roomStats can be set to 0 (off), 1 (basic), or 2 (detailed) to control the level of stats gathered
 
-# Stats
+## Setup
 
+No setup is required for this module. The level of statistics gathered can be controlled by setting `Memory.roomStats` to one of the following values:
+- 0: Off
+- 1: Basic
+- 2: Detailed
+
+## Stats
+
+The following interfaces define the statistics gathered by the module:
+
+### ControllerLevel
 ```TS
-    interface ControllerLevel {
-        level: number
-        progress: number
-        progressTotal: number
-    }
-
-interface RoomStats {
-        /**
-         * Game Time
-         */
-        gt: number
-        /**
-         * Remote Count
-         */
-        rc: number
-        /**
-         * Remote Energy Stored
-         */
-        res: number
-        /**
-         * Remote Energy Input Harvest
-         */
-        reih: number
-        /**
-         * Remote Energy Output Repair Other (non-barricade structures)
-         */
-        reoro: number
-        /**
-         * Remote Energy Output Build
-         */
-        reob: number
-        /**
-         * Remote Room CPU Usage
-         */
-        rrocu: number
-        /**
-         * Remote Room Visuals Manager CPU Usage
-         */
-        rrvmcu: number
-        /**
-         * Remote Construction Manager CPU Usage
-         */
-        rcmcu: number
-        /**
-         * Remote Role Manager CPU Usage
-         */
-        rrolmcu: number
-        /**
-         * Remote Role Manager Per Creep CPU Usage
-         */
-        rrolmpccu: number
-        /**
-         * Remote End Tick Creep Manager CPU Usage
-         */
-        retcmcu: number
-        /**
-         * Remote Power Role Manager CPU Usage
-         */
-        rprmcu: number
-        /**
-         * Remote Power Role Manager Per Creep CPU Usage
-         */
-        rprmpccu: number
-    }
-
-    interface RoomCommuneStats extends RoomStats {
-        /**
-         * Controller Level
-         */
-        cl: number
-        /**
-         * Energy Input Harvest
-         */
-        eih: number
-        /**
-         * Energy Input Bought
-         */
-        eib?: number
-        /**
-         * Energy Output Upgrade
-         */
-        eou: number
-        /**
-         * Energy Output Repair Other (non-barricade structures)
-         */
-        eoro: number
-        /**
-         * Energy Output Repair Wall or Rampart
-         */
-        eorwr: number
-        /**
-         * Energy Output Build
-         */
-        eob: number
-        /**
-         * Energy Output Sold
-         */
-        eos: number
-        /**
-         * Energy Output Spawn
-         */
-        eosp: number
-        /**
-         * Energy Output Power
-         */
-        eop: number
-        /**
-         * Minerals Harvested
-         */
-        mh: number
-        /**
-         * Energy Stored
-         */
-        es: number
-
-        /**
-         * Batteries Stored *10
-         */
-        bes: number
-        /**
-         * Creep Count
-         */
-        cc: number
-        /**
-         * Total Creep Count
-         */
-        tcc: number
-        /**
-         * Power Creep Count
-         */
-        pcc: number
-        /**
-         * Spawn Usage as a decimal
-         */
-        su: number
-        /**
-         * Ally Creep Request Manager CPU Usage
-         */
-        acrmcu: number
-        /**
-         * Claim Request Manager CPU Usage
-         */
-        clrmcu: number
-        /**
-         * Tower Manager CPU Usage
-         */
-        tmcu: number
-        /**
-         * Spawn Manager CPU Usage
-         */
-        smcu: number
-        /**
-         * Combat Request Manager CPU Usage
-         */
-        cormcu: number
-        /**
-         * Defence Manager CPU Usage
-         */
-        dmcu: number
-        /**
-         * Spawn Request Manager CPU Usage
-         */
-        srmcu: number
-        /**
-         * Room CPU Usage
-         */
-        rocu: number
-        /**
-         * Room Visuals Manager CPU Usage
-         */
-        rvmcu: number
-        /**
-         * Construction Manager CPU Usage
-         */
-        cmcu: number
-        /**
-         * Role Manager CPU Usage
-         */
-        rolmcu: number
-        /**
-         * Role Manager Per Creep CPU Usage
-         */
-        rolmpccu: number
-        /**
-         * End Tick Creep Manager CPU Usage
-         */
-        etcmcu: number
-        /**
-         * Power Role Manager CPU Usage
-         */
-        prmcu: number
-        /**
-         * Role Manager Per Creep CPU Usage
-         */
-        prmpccu: number
-    }
-
-    interface CpuUsers {
-        /**
-         * International Manager CPU Usage
-         */
-        imcu: number
-
-        /**
-         * Creep Organizer CPU Usage
-         */
-        cocu: number
-
-        /**
-         * Map Visuals Manager CPU Usage
-         */
-        mvmcu: number
-
-        /**
-         * Power Creep Organizer CPU Usage
-         */
-        pccu: number
-
-        /**
-         * Tick Config CPU Usage
-         */
-        tccu: number
-
-        /**
-         * Room Manager CPU Usage
-         */
-        roomcu: number
-
-        /**
-         * Stats Manager CPU Usage
-         */
-        smcu: number
-    }
-
-    type InternationalStatNames = keyof CpuUsers
-    type RoomStatNames = keyof RoomStats
-    type RoomCommuneStatNames = keyof RoomCommuneStats
-
-    interface Stats {
-        lastReset: number
-
-        lastTickTimestamp: number
-        tickLength: number
-
-        communeCount: number
-
-        resources: {
-            pixels: number
-            cpuUnlocks: number
-            accessKeys: number
-            credits: number
-        }
-
-        cpu: {
-            bucket: number
-            usage: number
-            limit: number
-        }
-
-        memory: {
-            usage: number
-            limit: number
-        }
-
-        heapUsage: number
-        gcl: ControllerLevel
-
-        gpl: ControllerLevel
-        rooms: { [roomName: string]: Partial<RoomCommuneStats> }
-        constructionSiteCount: number
-        CPUUsers: CpuUsers
-    }
+interface ControllerLevel {
+    level: number
+    progress: number
+    progressTotal: number
+}
 ```
 
-# Customize
+### RoomStats
 
-To add your own stats follow the process:
+```TS
+interface RoomStats {
+    gt: number // Game Time
+    rc: number // Remote Count
+    res: number // Remote Energy Stored
+    reih: number // Remote Energy Input Harvest
+    reoro: number // Remote Energy Output Repair Other (non-barricade structures)
+    reob: number // Remote Energy Output Build
+    rrocu: number // Remote Room CPU Usage
+    rrvmcu: number // Remote Room Visuals Manager CPU Usage
+    rcmcu: number // Remote Construction Manager CPU Usage
+    rrolmcu: number // Remote Role Manager CPU Usage
+    rrolmpccu: number // Remote Role Manager Per Creep CPU Usage
+    retcmcu: number // Remote End Tick Creep Manager CPU Usage
+    rprmcu: number // Remote Power Role Manager CPU Usage
+    rprmpccu: number // Remote Power Role Manager Per Creep CPU Usage
+}
+```
 
-1. Add stats to targetted type like roomStats, cpuUsers or your own
-2. If stat is International
-    1. Add it at the right location in `internationalEndTick`, and `preTick` if required.
-    2. Use average function if you want
-3. If stat is RoomStat
-    1. Add it at the right location in `roomCommuneFinalEndTick`, and pre tick if required
-    2. Add it in `roomConfig`
-    3 Add it in `GetLevelOfStatName`
-    4. Only if remote stat, add the right communeName and remoteName in `GetRemoteStatsName`
-    5. Use average function if you want
+### RoomCommuneStats
 
-This should be it, come to our discord for more support.
+```TS
+interface RoomCommuneStats extends RoomStats {
+    cl: number // Controller Level
+    eih: number // Energy Input Harvest
+    eib?: number // Energy Input Bought
+    eou: number // Energy Output Upgrade
+    eoro: number // Energy Output Repair Other (non-barricade structures)
+    eorwr: number // Energy Output Repair Wall or Rampart
+    eob: number // Energy Output Build
+    eos: number // Energy Output Sold
+    eosp: number // Energy Output Spawn
+    eop: number // Energy Output Power
+    mh: number // Minerals Harvested
+    es: number // Energy Stored
+    bes: number // Batteries Stored *10
+    cc: number // Creep Count
+    tcc: number // Total Creep Count
+    pcc: number // Power Creep Count
+    su: number // Spawn Usage as a decimal
+    acrmcu: number // Ally Creep Request Manager CPU Usage
+    clrmcu: number // Claim Request Manager CPU Usage
+    tmcu: number // Tower Manager CPU Usage
+    smcu: number // Spawn Manager CPU Usage
+    cormcu: number // Combat Request Manager CPU Usage
+    dmcu: number // Defence Manager CPU Usage
+    srmcu: number // Spawn Request Manager CPU Usage
+    rocu: number // Room CPU Usage
+    rvmcu: number // Room Visuals Manager CPU Usage
+}
+```
+
+Note that RoomCommuneStats extends RoomStats, meaning it includes all of the statistics defined in `
