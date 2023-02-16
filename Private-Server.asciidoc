@@ -1,0 +1,28 @@
+# Private Server
+
+How to create a quick and easy private server for testing
+
+## Steam Edition (Windows)
+
+1. Start Screeps
+2. Click Private Server
+3. Click Start
+4. Open Server location via CMD (`cd C:\Users\<user>\AppData\Local\Screeps\scripts\screeps.com\server`
+5. Run `npm install screepsmod-auth`
+6. In the `Screep Server` window, click `CLI` tab
+7. Type `setPassword('Username', 'YourDesiredPassword')`
+8. Open `screeps.json` (from the repo directory) and set up the `pServer` section
+```
+"pServer": {
+    "email": "SokarNox",
+    "password": "password",
+    "protocol": "http",
+    "hostname": "127.0.0.1",
+    "port": 21025,
+    "path": "/",
+    "branch": "default",
+    "uglify": false
+}
+```
+9. You can now run `npm run push-mmo` from the repo directory
+10. Done :-)
