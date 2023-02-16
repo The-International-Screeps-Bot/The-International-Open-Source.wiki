@@ -1,3 +1,5 @@
+This page is entirely out of date. Much of the information is based on an outdated version of the bot
+
 ## Naming
 
 First, add the role name to `constants.roles`, in the `constants.ts` file.
