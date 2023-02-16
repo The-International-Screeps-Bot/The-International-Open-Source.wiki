@@ -5,6 +5,7 @@
 * [Home](https://github.com/CarsonBurke/The-International-Screeps-Bot/wiki)
 * [Usage](https://github.com/CarsonBurke/The-International-Screeps-Bot/wiki/Usage)
 * [Commands](https://github.com/CarsonBurke/The-International-Screeps-Bot/wiki/Commands)
+* [Flags](https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/Flags)
 * [Settings](https://github.com/CarsonBurke/The-International-Screeps-Bot/wiki/Settings)
 
 ### Features
