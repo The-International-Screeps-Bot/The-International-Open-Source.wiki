@@ -1,6 +1,6 @@
 ## Introduction
 
-To begin using The International, please visit the bot's [readme](https://github.com/CarsonBurke/The-International-Screeps-Bot#readme). Once these steps have been followed, we can begin spawning in.
+To begin using The International, please visit the bot's [readme](https://github.com/The-International-Screeps-Bot/The-International-Open-Source#usage). Once these steps have been followed, we can begin spawning in.
 
 ## Spawning in
 
