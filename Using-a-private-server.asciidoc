@@ -1,6 +1,6 @@
 ## Introduction
 
-How to create a quick and easy private server for testing
+How to quickly set up a private server for bot development and testing.
 
 ## Docker Version
 
