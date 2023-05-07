@@ -15,7 +15,7 @@
 ### Contribution
 
 * [Contribute](https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/contribute)
-* [Using a private server](https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/Using-a-private-server)
+* [Using a private server](https://github.com/Screeps-Tutorials/Getting-Started/wiki/Using-a-Private-Server) (external)
 * [Creep roles](https://github.com/The-International-Screeps-Bot/The-International-Open-Source/wiki/Creep-Role-Contribution)
 
 ### Design
